@@ -1,0 +1,12 @@
+INFO:     127.0.0.1:33694 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33695 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33700 - "POST /api/rooms HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33701 - "POST /api/rooms HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33704 - "GET /api/messages?room=persist-general-check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33706 - "POST /api/files/upload HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33707 - "GET /api/files?room=persist-general-check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33708 - "DELETE /api/files/49a4d4f6855741e483942ef859e373b5 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33709 - "GET /api/files?room=persist-general-check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33710 - "GET /api/messages?room=persist-general-check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33713 - "DELETE /api/rooms/persist-general-check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33713 - "DELETE /api/rooms/persist-file-sharing-check HTTP/1.1" 200 OK
